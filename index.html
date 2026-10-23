@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" ,content="width=device-width" , initial-scale="1.0">
+        <title>VS code test page</title>
+        <style>
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background: linear-gradient(135g,#2563eb,#1e40af);
+                color: #ffffff;
+                height: 100vh;
+                display: table-footer-group;
+                justify-content: center;
+                align-items: center;
+                text-align: center;
+            }
+            .card {
+                background: rgba(255,255,255,0.1);
+                color: white;
+                border: none;
+                cursor: pointer;
+                margin-top: 15px ;
+                transition: background 0.3s;
+            }
+            h1 {
+                margin-top: 0;
+                font-size: 28px;
+            }
+            p{
+                font-size: 16px;
+                color: black;
+            }
+            button {
+                background-color: #5104e1;
+                color: white;
+                padding: 10px 20px;
+                font-size: 16px;
+                border-radius: 6px;
+                cursor: pointer;
+                margin-top: 15px;
+                transition: background 0.3s;
+            }
+            button:hover {
+                background-color: #059669;
+            }
+        </style>
+    </head>
+
+    <div class="card">
+        <h1>VS Code is working!</h1>
+        <p>If u can see this styled page in your browser, ur environment is ready to go.</p>
+        <button onclick="showAlert()">Click to Javascript</button>
+    </div>
+    <article>
+        <header>
+            <h1>What is a header tag?</h1>
+            <p>a header tag is a container for introductory content</p>
+            <nav>
+                <a href="#">home</a>
+                <a href="#">about</a>
+                <a href="#">contact</a>
+            </nav>
+            <aside><h2>ASIDE TAG</h2>aside represents content that is tangentially related to the content around it. if you remove it, the main content still makes complete sense
+                <br>extra piece of info for those who want it.
+                <br><h3>3 golden uses to remember</h3>
+                <br>INSIDE ARTICLE: deep-dive / history of that article
+                <br>INSIDE SECTION: tip / reference / glossary for that secTio.
+                <br>OUTSIDE: site-level extra(sidebar,ads,trending links)
+                <br><h3>Never use for maincontent, main navbar</h3>
+            </aside>
+        </header>
+       
+    </article>
+    
+    <p>Above is the header</p>
+    <footer>
+
+        <a href="#">email</a>
+        <a href="#">address</a>
+    </footer>
+    <script>
+        function showAlert() {
+        alert("Awesome! Both HTML, Javascript and CSS running successfully!")
+        }
+    </script>
+    </body>
+    </html>

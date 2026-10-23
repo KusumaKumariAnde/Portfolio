@@ -1,0 +1,45 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            height: 60px;
+            list-style: none;
+            padding: 0 20px;
+            background: rgb(179, 164, 233);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            color: rgb(2, 2, 2);
+        }
+        .navbar li:first-child {
+            margin-right: auto;
+        }
+        @media (max-width:600px) {
+            .navbar {
+                flex-direction: column;
+                height: auto;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li>logo</li>
+            <li>home</li>
+            <li>About</li>
+        </ul>
+        
+    </nav>
+    
+            
+      
+</body>
+</html>
